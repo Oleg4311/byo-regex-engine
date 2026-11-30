@@ -107,7 +107,7 @@ rustup target add wasm32-unknown-unknown && npm ci && npm run e2e   # песоч
 
 Релизы (`v*`) собираются на трёх ОС, содержат контрольные суммы и подтверждение происхождения: `gh attestation verify bre-v0.1.0-linux-amd64.tar.gz --repo Oleg4311/byo-regex-engine`.
 
-Лицензия: MIT. Сделано с помощью Claude.
+Лицензия: MIT.
 
 ---
 
@@ -126,4 +126,4 @@ let caps = re.captures("2026-11").unwrap();
 assert_eq!(caps.name("year").unwrap().as_str(), "2026");
 ```
 
-Release artifacts carry SHA-256 sums and build provenance (`gh attestation verify`). MIT licensed. Built with Claude.
+Release artifacts carry SHA-256 sums and build provenance (`gh attestation verify`). MIT licensed.
